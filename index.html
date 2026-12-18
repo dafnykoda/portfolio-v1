@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dafny Koda — Design &amp; Technology</title>
+
+  <!-- Google Fonts Gratuitas (SIL OFL) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Devicon (Logos oficiais coloridas das ferramentas) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+  <!-- Folha de Estilo Principal -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Rendas laterais fixas -->
+  <img src="assets/bordado-lateral.png" alt="" class="side-lace lace-left" aria-hidden="true">
+  <img src="assets/bordado-lateral.png" alt="" class="side-lace lace-right" aria-hidden="true">
+
+  <!-- ==================================================
+       1. CABEÇALHO (HEADER)
+       ================================================== -->
+  <header class="site-header">
+    <a href="#" class="logo">&lt;koda&gt;</a>
+    <nav class="nav-links">
+      <a href="#sobre">Sobre</a>
+      <a href="#identidade">Identidade Visual</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+      <a href="en.html" class="lang-btn" title="English version">EN</a>
+      <button id="theme-toggle" class="theme-switch" type="button" title="Alternar tema" aria-label="Alternar tema">
+        <!-- Ícone Sol (aparece na direita no modo claro) -->
+        <svg class="switch-sun" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 1.5l1.8 2.9 3.4-.5.6 3.3 3.1 1.4-1.2 3.1 1.2 3.1-3.1 1.4-.6 3.3-3.4-.5L12 22.5l-1.8-2.9-3.4.5-.6-3.3-3.1-1.4 1.2-3.1-1.2-3.1 3.1-1.4.6-3.3 3.4.5L12 1.5z" fill="currentColor"/>
+          <circle cx="12" cy="12" r="5" fill="#F4F4F7"/>
+        </svg>
+
+        <!-- Ícone Lua com estrelinhas (aparece na esquerda no modo escuro) -->
+        <svg class="switch-moon" viewBox="0 0 36 24" aria-hidden="true">
+          <path d="M19.2 4.5a8.2 8.2 0 1 0 3.3 14.9 6.6 6.6 0 1 1-3.3-14.9z" fill="currentColor"/>
+          <!-- Estrelinhas de 4 pontas -->
+          <path d="M27.5 6.5l.6 1.8 1.8.6-1.8.6-.6 1.8-.6-1.8-1.8-.6 1.8-.6.6-1.8z" fill="currentColor"/>
+          <path d="M14.5 2.5l.35 1 1 .35-1 .35-.35 1-.35-1-1-.35 1-.35.35-1z" fill="currentColor"/>
+          <path d="M30 14.5l.35 1 1 .35-1 .35-.35 1-.35-1-1-.35 1-.35.35-1z" fill="currentColor"/>
+          <path d="M11 18.5l.4 1.1 1.1.4-1.1.4-.4 1.1-.4-1.1-1.1-.4 1.1-.4.4-1.1z" fill="currentColor"/>
+        </svg>
+
+        <!-- Bolinha deslizante -->
+        <span class="switch-thumb"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================================================
+         2. CAPA / HERO (SEM DUPLICAÇÃO + ROSA PIXELADA)
+         ================================================== -->
+    <section class="hero reveal">
+      <div class="hero-content">
+        <span class="hero-tag">DESIGN × TECHNOLOGY;</span>
+        <h1 class="hero-title">
+          Construindo pontes entre <span class="highlight-bordo">comunicação visual</span>, interfaces e sistemas.
+        </h1>
+        <p class="hero-subtitle">curadoria de marca, social media e direção visual.</p>
+      </div>
+
+      <div class="hero-embroidery">
+        <img src="assets/rosa-pixel.png" alt="Rosa branca em pixel art cinza" class="hero-flower">
+      </div>
+    </section>
+
+    <!-- ==================================================
+         3. SEÇÃO 01 — SOBRE MIM & TRAJETÓRIA
+         ================================================== -->
+    <section id="sobre" class="section-container reveal">
+      <div class="section-header">
+        <span class="section-number">01.</span>
+        <span class="meta-note">TRAJETÓRIA &amp; FERRAMENTAS</span>
+        <h2>Sobre Mim</h2>
+      </div>
+
+      <!-- Foto + Texto -->
+      <div class="about-grid">
+        <div class="polaroid-wrapper">
+          <div class="polaroid-card">
+            <div class="polaroid-photo">
+              <img src="assets/dafny-foto.jpg" alt="Dafny Koda">
+            </div>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <h3 class="about-greeting">Olá!</h3>
+          <p class="about-intro">
+            Eu sou a <strong>Dafny Koda,</strong> graduanda em Sistemas de Informação pela UFVJM, atuando entre design digital, tecnologia e inteligência artificial generativa.
+          </p>
+          <p>
+            Gosto de transformar ideias em experiências visuais claras, seja estruturando uma identidade de marca, organizando um feed comercial ou desenvolvendo interfaces web. Minha trajetória une a base analítica da computação com a sensibilidade do trabalho manual e editorial, sempre buscando soluções acessíveis, autênticas e bem construídas.
+          </p>
+        </div>
+      </div>
+
+      <!-- Ferramentas & Skills em linha até o final -->
+      <div class="skills-block">
+        <h3>Ferramentas &amp; Tecnologias</h3>
+        <div class="tools-grid">
+          <div class="tool-item">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="Figma">
+            <span>Figma</span>
+          </div>
+          <div class="tool-item">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" alt="Canva">
+            <span>Canva</span>
+          </div>
+          <div class="tool-item">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-original.svg" alt="Photoshop">
+            <span>Photoshop</span>
+          </div>
+          <div class="tool-item">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/illustrator/illustrator-plain.svg" alt="Illustrator">
+            <span>Illustrator</span>
+          </div>
+          <div class="tool-item">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5">
+            <span>HTML5</span>
+          </div>
+          <div class="tool-item">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3">
+            <span>CSS3</span>
+          </div>
+          <div class="tool-item">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript">
+            <span>JavaScript</span>
+          </div>
+          <div class="tool-item">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git">
+            <span>Git</span>
+          </div>
+          <div class="tool-item">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub">
+            <span>GitHub</span>
+          </div>
+          <div class="tool-item">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code">
+            <span>VS Code</span>
+          </div>
+        </div>
+
+        <div class="skills-list">
+          <span class="tag">Identidade Visual</span>
+          <span class="tag">Social Media</span>
+          <span class="tag">Design Editorial</span>
+          <span class="tag">UI/UX</span>
+          <span class="tag">Edição de Vídeo (CapCut)</span>
+          <span class="tag">IA Generativa</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         4. SEÇÃO 02 — IDENTIDADES VISUAIS (BRANDING)
+         ================================================== -->
+    <section id="identidade" class="section-container reveal">
+      <div class="section-header">
+        <span class="section-number">02.</span>
+        <span class="section-tag">IDENTIDADE VISUAL &amp; BRANDING</span>
+        <h2>Identidades Visuais</h2>
+        <p class="section-desc">
+          Desenvolvimento de guias de marca, paletas cromáticas, tipografia e aplicações digitais.
+        </p>
+      </div>
+
+      <!-- CASE 1: CASI -->
+      <article class="case-grid">
+        <div class="case-main">
+          <div class="media-frame">
+            <img src="assets/casi-guia.png" alt="Guia de Identidade Visual CASI">
+          </div>
+          <div class="case-caption">
+            <span class="meta-note">eleita por votação estudantil</span>
+            <h3>CASI — Gestão Projeto Lovelace (2026–2027)</h3>
+            <p>
+              Criação da identidade visual oficial do Centro Acadêmico de Sistemas de Informação da UFVJM,
+              contemplando paleta, tipografia, elementos gráficos e diretrizes para redes sociais.
+            </p>
+          </div>
+        </div>
+
+        <div class="case-side">
+          <div class="media-frame">
+            <img src="assets/casi-certificado.png" alt="Certificado Institucional CASI">
+          </div>
+          <div class="phone-mockup tilt-right">
+            <div class="phone-screen">
+              <img src="assets/casi-feed.jpg" alt="Feed Instagram @casi.ufvjm">
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ==================================================
+         5. SEÇÃO 03 — SOCIAL MEDIA & PUBLICIDADE
+         ================================================== -->
+    <section id="projetos" class="section-container">
+      <div class="section-header section-header-divider reveal">
+        <span class="section-number">03.</span>
+        <span class="section-tag">SOCIAL MEDIA &amp; PUBLICIDADE</span>
+        <h2>Trabalhos Selecionados</h2>
+      </div>
+
+      <!-- PROJETO 1: IMPÉRIO FITNESS -->
+      <article class="editorial-row reveal imperio-layout">
+        <!-- COLUNA DA ESQUERDA: TEXTO + CARROSSEL LOGO ABAIXO -->
+        <div class="imperio-left-col">
+          <div class="row-text">
+            <span class="meta-note">direção de arte &amp; conteúdo</span>
+            <h3 class="interactive-title">Império Fitness</h3>
+            <p>
+              Desenvolvimento de peças para redes sociais com foco em alto impacto visual, leitura rápida
+              e consistência estética para comunicação comercial esportiva.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Social Media</span>
+              <span class="tag">Direção de Arte</span>
+            </div>
+          </div>
+
+          <div class="imperio-carousel">
+            <img src="assets/imperio-carrossel.png" alt="Carrossel Missão Império Fitness" class="no-shadow-img">
+          </div>
+        </div>
+
+        <!-- COLUNA DA DIREITA: FEED GRANDE -->
+        <div class="row-media">
+          <div class="phone-mockup phone-large tilt-right">
+            <div class="phone-screen">
+              <img src="assets/imperio-feed.jpg" alt="Instagram Império Fitness">
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJETO 2: ANA MORAIS ARTESANATOS -->
+      <article class="editorial-row reverse reveal">
+        <div class="row-text">
+          <span class="meta-note">gestão de marca &amp; social media</span>
+          <h3 class="interactive-title">Ana Morais Artesanatos</h3>
+          <p>
+            Curadoria visual, produção de conteúdo e fotografia orgânica para ateliê de artesanato local, com foco em organização estética do feed e conversão via WhatsApp.
+          </p>
+          <div class="project-tags">
+            <span class="tag">Social Media</span>
+            <span class="tag">Fotografia de Produto</span>
+            <span class="tag">Ateliê Local</span>
+          </div>
+        </div>
+
+        <div class="row-media dual-phones">
+          <div class="profile-rect-card tilt-left">
+            <img src="assets/anamo-perfil.jpeg" alt="Instagram Perfil Ana Morais Artesanatos">
+          </div>
+          <div class="phone-mockup tilt-right">
+            <div class="phone-screen">
+              <img src="assets/anamo-feed.jpg" alt="Instagram Feed Ana Morais Artesanatos">
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJETO 3: NEURON II -->
+      <article class="editorial-row reveal">
+        <div class="row-text">
+          <span class="meta-note">comunicação institucional</span>
+          <h3 class="interactive-title">NEURON II</h3>
+          <p>
+            Criação de postagens informativas e humanizadas para clínica multidisciplinar, priorizando
+            clareza, acolhimento visual e alinhamento institucional.
+          </p>
+          <div class="project-tags">
+            <span class="tag">Comunicação</span>
+            <span class="tag">Social Media</span>
+          </div>
+        </div>
+        <div class="row-media">
+          <div class="phone-mockup tilt-left">
+            <div class="phone-screen">
+              <img src="assets/neuron-feed.jpg" alt="Instagram NEURON II">
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJETO 4: SORVETES E AÇAÍ DUDÉ -->
+      <article class="editorial-row reverse reveal">
+        <div class="row-text">
+          <span class="meta-note">design promocional</span>
+          <h3 class="interactive-title">Sorvetes e Açaí DuDé</h3>
+          <p>
+            Peça comercial desenvolvida para divulgação de delivery e promoções locais, destacando produto,
+            hierarquia de informações e apelo visual direto para conversão.
+          </p>
+          <div class="project-tags">
+            <span class="tag">Banner Promocional</span>
+            <span class="tag">Publicidade Local</span>
+          </div>
+        </div>
+        <div class="row-media">
+          <div class="banner-frame">
+            <img src="assets/dude-banner.png" alt="Banner Promocional Sorvetes e Açaí DuDé">
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- ==================================================
+       6. RODAPÉ (FOOTER / CONTATO)
+       ================================================== -->
+  <footer id="contato" class="site-footer">
+    <div class="footer-left">
+      <a href="#" class="logo">&lt;koda&gt;</a>
+      <span class="footer-tag">DESIGN × TECHNOLOGY;</span>
+    </div>
+    <div class="footer-links">
+      <a href="https://www.linkedin.com/in/dafnypk/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="https://github.com/dafnykoda" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="mailto:dafnypk@outlook.com">E-mail ↗</a>
+    </div>
+  </footer>
+
+  <!-- Script de Animação Suave ao Rolar e Interação com Mouse -->
+  <script>
+    // 1. Animação suave de entrada ao rolar (Scroll Reveal)
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+        }
+      });
+    }, { threshold: 0.12 });
+    reveals.forEach(el => observer.observe(el));
+
+    // 2. Títulos que reagem e inclinam com o mouse
+    const interactiveTitles = document.querySelectorAll('.interactive-title, .hero-title');
+    interactiveTitles.forEach(title => {
+      title.addEventListener('mousemove', (e) => {
+        const rect = title.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
+        title.style.transform = `perspective(600px) rotateX(${y * -6}deg) rotateY(${x * 8}deg) translate(${x * 4}px, ${y * 3}px)`;
+      });
+      title.addEventListener('mouseleave', () => {
+        title.style.transform = 'perspective(600px) rotateX(0deg) rotateY(0deg) translate(0, 0)';
+      });
+    });
+
+    // 3. Movimento sutil orgânico nas molduras
+    const floatItems = document.querySelectorAll('.profile-rect-card, .phone-mockup, .polaroid-card');
+    floatItems.forEach(item => {
+      item.addEventListener('mousemove', (e) => {
+        const rect = item.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
+        item.style.transform = `translate(${x * 6}px, ${y * 6}px) rotate(${x * 3}deg) scale(1.02)`;
+      });
+      item.addEventListener('mouseleave', () => {
+        item.style.transform = '';
+      });
+    });
+
+    // 4. Modo Escuro (Toggle Switch)
+    const themeBtn = document.getElementById('theme-toggle');
+    if (localStorage.getItem('theme') === 'dark') {
+      document.body.classList.add('dark-mode');
+    }
+
+    themeBtn.addEventListener('click', () => {
+      document.body.classList.toggle('dark-mode');
+      const isDark = document.body.classList.contains('dark-mode');
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
+    });
+  </script>
+</body>
+</html>
