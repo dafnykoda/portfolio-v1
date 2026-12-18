@@ -2,7 +2,7 @@
 
 > Este é o meu **primeiro portfólio pessoal**, desenvolvido em formato **provisório** para reunir meus trabalhos atuais em design visual, social media e interfaces web enquanto construo uma versão mais completa.
 
-🔗 **Acesse o site:** [dafnykoda.github.io](https://dafnykoda.github.io)  
+🔗 **Acesse o site:** [dafnykoda.github.io/portfolio-v1](https://dafnykoda.github.io/portfolio-v1/)
 *(Disponível em Português e Inglês)*
 
 ---
